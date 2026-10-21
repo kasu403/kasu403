@@ -1,42 +1,29 @@
-# 👾 Hello
+# 👋 Hi, I'm Mavi
 
-I'm a technology student interested in automation, data, and web development.
+I'm a Software Engineering student interested in **data and database systems**. I'm building my skills through my studies, personal projects, and hands-on experience working with databases.
 
-Currently learning and exploring:
-- Python
-- C
-- JavaScript
-- Object-Oriented Programming
-- Data Structures
-- APIs and Data Manipulation
+## Currently learning
+- SQL and relational databases
+- Python for data manipulation and automation
+- APIs and data integration
+- Data structures and object-oriented programming
 
 ## Interests
-- Automation
-- Web scraping and data manipulation
-- Web development
-- User interfaces
-- Logic and problem-solving
-- APIs and system integration
+- Data engineering
+- Databases and SQL
+- Data ingestion and transformation
+- Web scraping and automation
+- Data quality and organization
 
-## Technologies
+## Technologies & tools
 
-![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript)
 ![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python)
-![C](https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c)
+![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge)
 ![Pandas](https://img.shields.io/badge/Pandas-111111?style=for-the-badge&logo=pandas)
-![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react)
-![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=sql)
-
-## Tools
-
-![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github)
-![Selenium](https://img.shields.io/badge/Selenium-111111?style=for-the-badge&logo=selenium)
-![VS Code](https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode)
-![Vite](https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite)
 ![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql)
+![Selenium](https://img.shields.io/badge/Selenium-111111?style=for-the-badge&logo=selenium)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github)
 
 > What you know has no value. The real value lies in what you do with what you know.
