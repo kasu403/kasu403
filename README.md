@@ -8,7 +8,7 @@ I'm a Software Engineering student focused on **Data Systems, Databases, and Web
 - **Frontend:** JavaScript (ES6+), React, HTML5, CSS3
 - **Embedded & Hardware:** C/C++, ESP32 prototyping
 
-## 🛠️ Technologies & Tools
+## ∞ Technologies & Tools
 
 ![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python)
 ![SQL](https://img.shields.io/badge/SQL-111111?style=for-the-badge)
